@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T20:28:03.884Z",
+  "updated": "2026-11-30T08:12:06.343Z",
   "window": "month",
   "games": [
     {
       "name": "Project Zomboid",
-      "hours": 13.3,
+      "hours": 12.5,
       "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/108600/capsule_184x69.jpg",
       "url": "https://store.steampowered.com/app/108600/"
     },
@@ -15,20 +15,20 @@
       "url": "https://store.steampowered.com/app/1422450/"
     },
     {
-      "name": "Half Sword",
-      "hours": 2.7,
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2397300/capsule_184x69.jpg",
-      "url": "https://store.steampowered.com/app/2397300/"
-    },
-    {
       "name": "Cyberpunk 2077",
       "hours": 1.8,
       "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/capsule_184x69.jpg",
       "url": "https://store.steampowered.com/app/1091500/"
     },
     {
+      "name": "Half Sword",
+      "hours": 1.7,
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2397300/capsule_184x69.jpg",
+      "url": "https://store.steampowered.com/app/2397300/"
+    },
+    {
       "name": "BeamNG.drive",
-      "hours": 1.1,
+      "hours": 0.9,
       "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/284160/capsule_184x69.jpg",
       "url": "https://store.steampowered.com/app/284160/"
     }
