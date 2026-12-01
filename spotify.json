@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:12:05.467Z",
+  "updated": "2026-12-01T01:55:40.639Z",
   "tracks": [
     {
       "name": "BREAK A NECK (w/ Ayesha Erotica)",
@@ -35,17 +35,6 @@
       }
     },
     {
-      "name": "In Love With Myself (from Cyberpunk: Edgerunners 2)",
-      "artists": "Petite Meller, Kalman Chodakiewitz, Eli Shiffman",
-      "album": "In Love With Myself (from Cyberpunk: Edgerunners 2)",
-      "image": "https://i.scdn.co/image/ab67616d0000485154684ebe2a0f2bf6b1023c34",
-      "url": "https://open.spotify.com/track/5uKBhXUSYkwdoV4M6vfn8l",
-      "preview": {
-        "source": "deezer",
-        "id": 4350396112
-      }
-    },
-    {
       "name": "West Coast",
       "artists": "Lana Del Rey",
       "album": "Ultraviolence (Deluxe)",
@@ -55,6 +44,14 @@
         "source": "deezer",
         "id": 79363293
       }
+    },
+    {
+      "name": "Faster n Harder - Mega Mix",
+      "artists": "Sassy Scene, Anarchist Sanctuary, 6arelyhuman, Tara Yummy, asteria, kets4eki",
+      "album": "Faster n Harder (Mega Mix)",
+      "image": "https://i.scdn.co/image/ab67616d00004851557d4c8e58e6b5990daccf40",
+      "url": "https://open.spotify.com/track/5mcG1R4EidD3Kl7iWxEP9I",
+      "preview": null
     }
   ]
 }
