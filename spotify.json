@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:50:33.837Z",
+  "updated": "2026-12-10T14:25:07.514Z",
   "tracks": [
     {
       "name": "My Shit",
@@ -46,14 +46,14 @@
       }
     },
     {
-      "name": "Heartbeat (Speed Version)",
-      "artists": "Sped-O",
-      "album": "Because The Sped Ups",
-      "image": "https://i.scdn.co/image/ab67616d00004851e838a7b676f993d2dd470aea",
-      "url": "https://open.spotify.com/track/4LohCOEa8EKRj9GvAcsqjn",
+      "name": "Oaxacostyle",
+      "artists": "M3LOON, Tensec, Dom Casanova",
+      "album": "Minorías",
+      "image": "https://i.scdn.co/image/ab67616d00004851f84a396f690ec6c38e5b5458",
+      "url": "https://open.spotify.com/track/5uRxgLCF4BQtAlsYDBd4Nf",
       "preview": {
         "source": "deezer",
-        "id": 3025696341
+        "id": 4299646912
       }
     }
   ]
