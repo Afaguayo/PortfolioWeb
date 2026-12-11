@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T14:25:07.514Z",
+  "updated": "2026-12-11T09:12:46.439Z",
   "tracks": [
     {
       "name": "My Shit",
@@ -35,17 +35,6 @@
       }
     },
     {
-      "name": "Under Your Spell",
-      "artists": "Snow Strippers",
-      "album": "April Mixtape 3",
-      "image": "https://i.scdn.co/image/ab67616d0000485117dbd78819c31da3641cb8ca",
-      "url": "https://open.spotify.com/track/5q0N5SaFhROG9UQiPukv9p",
-      "preview": {
-        "source": "deezer",
-        "id": 3650206152
-      }
-    },
-    {
       "name": "Oaxacostyle",
       "artists": "M3LOON, Tensec, Dom Casanova",
       "album": "Minorías",
@@ -54,6 +43,17 @@
       "preview": {
         "source": "deezer",
         "id": 4299646912
+      }
+    },
+    {
+      "name": "way back",
+      "artists": "Travis Scott",
+      "album": "Birds In The Trap Sing McKnight",
+      "image": "https://i.scdn.co/image/ab67616d000048518752a7355996e64709247c53",
+      "url": "https://open.spotify.com/track/2Zy7XVdxyZQB8xp5xbpJdl",
+      "preview": {
+        "source": "deezer",
+        "id": 131983308
       }
     }
   ]
