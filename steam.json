@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T07:49:26.713Z",
+  "updated": "2026-12-15T10:02:03.154Z",
   "window": "month",
   "games": [
     {
@@ -13,6 +13,12 @@
       "hours": 1.2,
       "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/capsule_184x69.jpg",
       "url": "https://store.steampowered.com/app/1422450/"
+    },
+    {
+      "name": "Wallpaper Engine",
+      "hours": 0,
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/431960/capsule_184x69.jpg",
+      "url": "https://store.steampowered.com/app/431960/"
     }
   ]
 }
