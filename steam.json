@@ -1,19 +1,7 @@
 {
-  "updated": "2026-12-16T17:09:47.714Z",
+  "updated": "2026-12-17T00:01:12.088Z",
   "window": "month",
   "games": [
-    {
-      "name": "Deadlock",
-      "hours": 1.2,
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/capsule_184x69.jpg",
-      "url": "https://store.steampowered.com/app/1422450/"
-    },
-    {
-      "name": "Half Sword",
-      "hours": 0.2,
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2397300/capsule_184x69.jpg",
-      "url": "https://store.steampowered.com/app/2397300/"
-    },
     {
       "name": "Wallpaper Engine",
       "hours": 0,
