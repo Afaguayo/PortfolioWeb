@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:55:40.662Z",
+  "updated": "2026-12-19T05:04:38.872Z",
   "tracks": [
     {
       "name": "My Shit",
@@ -35,17 +35,6 @@
       }
     },
     {
-      "name": "way back",
-      "artists": "Travis Scott",
-      "album": "Birds In The Trap Sing McKnight",
-      "image": "https://i.scdn.co/image/ab67616d000048518752a7355996e64709247c53",
-      "url": "https://open.spotify.com/track/2Zy7XVdxyZQB8xp5xbpJdl",
-      "preview": {
-        "source": "deezer",
-        "id": 132201182
-      }
-    },
-    {
       "name": "4 Raws",
       "artists": "EsDeeKid",
       "album": "Rebel",
@@ -54,6 +43,17 @@
       "preview": {
         "source": "deezer",
         "id": 4394661181
+      }
+    },
+    {
+      "name": "Oaxacostyle",
+      "artists": "M3LOON, Tensec, Dom Casanova",
+      "album": "Minorías",
+      "image": "https://i.scdn.co/image/ab67616d00004851f84a396f690ec6c38e5b5458",
+      "url": "https://open.spotify.com/track/5uRxgLCF4BQtAlsYDBd4Nf",
+      "preview": {
+        "source": "deezer",
+        "id": 4299646912
       }
     }
   ]
