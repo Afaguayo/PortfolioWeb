@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:14:16.114Z",
+  "updated": "2026-12-20T04:54:38.212Z",
   "tracks": [
     {
       "name": "My Shit",
@@ -7,7 +7,10 @@
       "album": "Artist",
       "image": "https://i.scdn.co/image/ab67616d00004851f2baf6d743ae26f97777f026",
       "url": "https://open.spotify.com/track/5uQOauh47VFt3B2kV9kRXw",
-      "preview": null
+      "preview": {
+        "source": "deezer",
+        "id": 127676945
+      }
     },
     {
       "name": "West Coast",
@@ -16,8 +19,8 @@
       "image": "https://i.scdn.co/image/ab67616d000048511624590458126fc8b8c64c2f",
       "url": "https://open.spotify.com/track/5Y6nVaayzitvsD5F7nr3DV",
       "preview": {
-        "source": "itunes",
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/d4/ed/9ad4ed86-446e-f816-d0f3-e4a26cc75eb3/mzaf_5987177005357739611.plus.aac.p.m4a"
+        "source": "deezer",
+        "id": 79363293
       }
     },
     {
@@ -26,7 +29,10 @@
       "album": "Rebel",
       "image": "https://i.scdn.co/image/ab67616d000048510d182ef19ec714adc178895b",
       "url": "https://open.spotify.com/track/4xevQScL0eG6pUL3qeMcKu",
-      "preview": null
+      "preview": {
+        "source": "deezer",
+        "id": 4394661181
+      }
     },
     {
       "name": "BREAK A NECK (w/ Ayesha Erotica)",
@@ -34,7 +40,10 @@
       "album": "BREAK A NECK (w/ Ayesha Erotica)",
       "image": "https://i.scdn.co/image/ab67616d000048519d70ac9ff4feff58ca037a2a",
       "url": "https://open.spotify.com/track/5pG4nmg7DUdKiUiW7u9O4V",
-      "preview": null
+      "preview": {
+        "source": "deezer",
+        "id": 2690581542
+      }
     },
     {
       "name": "way back",
@@ -43,8 +52,8 @@
       "image": "https://i.scdn.co/image/ab67616d000048518752a7355996e64709247c53",
       "url": "https://open.spotify.com/track/2Zy7XVdxyZQB8xp5xbpJdl",
       "preview": {
-        "source": "itunes",
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/56/75/325675a9-6fd6-923d-2f9f-ee5fb907c717/mzaf_16652380091517865303.plus.aac.p.m4a"
+        "source": "deezer",
+        "id": 132201182
       }
     }
   ]
