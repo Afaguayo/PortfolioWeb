@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-24T22:49:55.293Z",
+  "updated": "2026-12-25T05:55:25.798Z",
   "window": "month",
   "games": [
+    {
+      "name": "Deadlock",
+      "hours": 1.5,
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/capsule_184x69.jpg",
+      "url": "https://store.steampowered.com/app/1422450/"
+    },
     {
       "name": "Wallpaper Engine",
       "hours": 0,
