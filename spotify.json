@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:56:53.766Z",
+  "updated": "2026-12-26T21:45:45.373Z",
   "tracks": [
     {
       "name": "My Shit",
@@ -35,6 +35,17 @@
       }
     },
     {
+      "name": "altafarra_remix",
+      "artists": "KAROL G, La Obsesion",
+      "album": "altafarra_remix",
+      "image": "https://i.scdn.co/image/ab67616d00004851c7764881dbb6b0e56a1e4dbb",
+      "url": "https://open.spotify.com/track/1XHlSEOny2yOhMzhwsZVCb",
+      "preview": {
+        "source": "deezer",
+        "id": 4456646772
+      }
+    },
+    {
       "name": "Oaxacostyle",
       "artists": "M3LOON, Tensec, Dom Casanova",
       "album": "Minorías",
@@ -44,14 +55,6 @@
         "source": "deezer",
         "id": 4299646912
       }
-    },
-    {
-      "name": "Perreala - Hardtekk",
-      "artists": "Nobdy, Thery, Neoperreo, Yndiro",
-      "album": "Perreala (Hardtekk)",
-      "image": "https://i.scdn.co/image/ab67616d00004851091037b55e4fff07150ec6bd",
-      "url": "https://open.spotify.com/track/7vG7iDjebshqt81pIisXHa",
-      "preview": null
     }
   ]
 }
